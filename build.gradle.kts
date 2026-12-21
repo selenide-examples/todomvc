@@ -21,7 +21,7 @@ dependencies {
         }
     }
     testImplementation("com.microsoft.playwright:playwright:1.66.0")
-    testImplementation("com.microsoft.playwright:driver-bundle:1.65.2")
+    testImplementation("com.microsoft.playwright:driver-bundle:1.66.1")
 }
 
 java {
