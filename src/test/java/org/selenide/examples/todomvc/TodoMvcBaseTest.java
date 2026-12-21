@@ -12,8 +12,8 @@ import static com.codeborne.selenide.Condition.matchText;
 import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Selenide.$;
 import static com.codeborne.selenide.Selenide.$$;
-import static com.codeborne.selenide.Selenide.clearBrowserCookies;
-import static com.codeborne.selenide.Selenide.clearBrowserLocalStorage;
+import static com.codeborne.selenide.Selenide.cookies;
+import static com.codeborne.selenide.Selenide.localStorage;
 import static com.codeborne.selenide.Selenide.open;
 import static com.codeborne.selenide.Selenide.refresh;
 import static com.codeborne.selenide.Selenide.sleep;
@@ -29,8 +29,8 @@ abstract class TodoMvcBaseTest {
   public void setUp() {
     Configuration.fastSetValue = false;
     if (hasWebDriverStarted()) {
-      clearBrowserCookies();
-      clearBrowserLocalStorage();
+      cookies().clear();
+      localStorage().clear();
     }
     open(url);
   }
